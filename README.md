@@ -38,6 +38,8 @@
 
 **[CrimpIQ](https://github.com/Wassimhfaiedh/CrimpIQ)** · Wire-crimp quality inspection from force curves, with XGBoost, MLflow, and an automated AWS deployment.
 
+[![CrimpIQ preview: correct crimps and defect classes](https://raw.githubusercontent.com/Wassimhfaiedh/CrimpIQ/main/assets/crimpiq-quality-classes.png)](https://github.com/Wassimhfaiedh/CrimpIQ)
+
 <h3>Video Search & Retrieval</h3>
 
 <table>
