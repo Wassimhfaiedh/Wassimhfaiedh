@@ -34,17 +34,14 @@
 
 <h2 align="center">Featured AI Projects</h2>
 
+### Industrial AI & MLOps
+
+**[CrimpIQ](https://github.com/Wassimhfaiedh/CrimpIQ)** · Wire-crimp quality inspection from force curves, with XGBoost, MLflow, and an automated AWS deployment.
+
+<h3>Video Search & Retrieval</h3>
+
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <h3 align="center">
-        <strong><a href="https://github.com/Wassimhfaiedh/Multispectral-Object-Detection-YOLO26-Cross-Modal-RGB-Thermal-Fusion">Multispectral-Object-Detection-YOLO26</a></h3>
-      <p align="center">
-        <img src="assets/rgbt-yolo.png" width="100%" alt="RGB-Thermal Multispectral YOLO project preview" />
-      </p>
-      <p><strong>Dual-input object detection</strong> system that fuses <strong>RGB</strong> and <strong>thermal</strong> features for robust <strong>person</strong> and <strong>vehicle detection</strong> in challenging visibility conditions.</p>
-      <p><code><strong>RGB-Thermal Fusion</strong></code> <code><strong>YOLO26</strong></code> <code><strong>PyTorch</strong></code></p>
-    </td>
     <td width="50%" valign="top">
       <h3 align="center">
         <strong><a href="https://github.com/Wassimhfaiedh/VisionTalk-Multimodal-RAG-Video-Understanding">Vision Talk</a></strong>
@@ -55,7 +52,22 @@
       <p><strong>Multimodal Video RAG</strong> platform that transforms <strong>video</strong> into searchable memory with <strong>semantic retrieval</strong>, <strong>timestamped results</strong>, and <strong>natural-language question answering</strong>.</p>
       <p><code><strong>VLM</strong></code> <code><strong>Video RAG</strong></code> <code><strong>Semantic Search</strong></code></p>
     </td>
+    <td width="50%" valign="top">
+      <h3 align="center">
+        <strong><a href="https://github.com/Wassimhfaiedh/TunisianVehicleSearch">Tunisian Vehicle Search</a></strong>
+      </h3>
+      <p align="center">
+        <img src="assets/tunisian-vehicle-search.jpg" width="70%" alt="Tunisian Vehicle Search project preview" />
+      </p>
+      <p><strong>AI-powered vehicle search</strong> platform that detects <strong>vehicles</strong>, reads <strong>Tunisian license plates</strong>, and retrieves matches using <strong>text</strong>, <strong>image</strong>, or <strong>plate queries</strong>.</p>
+      <p><code><strong>YOLO</strong></code> <code><strong>CLIP</strong></code> <code><strong>Plate Recognition</strong></code></p>
+    </td>
   </tr>
+</table>
+
+<h3>Retail & Visual Monitoring</h3>
+
+<table>
   <tr>
     <td width="50%" valign="top">
       <h3 align="center">
@@ -69,18 +81,6 @@
     </td>
     <td width="50%" valign="top">
       <h3 align="center">
-        <strong><a href="https://github.com/Wassimhfaiedh/TunisianVehicleSearch">Tunisian Vehicle Search</a></strong>
-      </h3>
-      <p align="center">
-        <img src="assets/tunisian-vehicle-search.jpg" width="70%" alt="Tunisian Vehicle Search project preview" />
-      </p>
-      <p><strong>AI-powered vehicle search</strong> platform that detects <strong>vehicles</strong>, reads <strong>Tunisian license plates</strong>, and retrieves matches using <strong>text</strong>, <strong>image</strong>, or <strong>plate queries</strong>.</p>
-      <p><code><strong>YOLO</strong></code> <code><strong>CLIP</strong></code> <code><strong>Plate Recognition</strong></code></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3 align="center">
         <strong><a href="https://github.com/Wassimhfaiedh/VisionGuard">VisionGuard</a></strong>
       </h3>
       <p align="center">
@@ -88,6 +88,22 @@
       </p>
       <p><strong>Intelligent surveillance system</strong> that detects and tracks <strong>security events</strong>, generates <strong>visual descriptions</strong>, and produces <strong>real-time alerts</strong> and <strong>event logs</strong>.</p>
       <p><code><strong>Smart Surveillance</strong></code> <code><strong>Object Tracking</strong></code> <code><strong>VLM</strong></code></p>
+    </td>
+  </tr>
+</table>
+
+<h3>Detection & Tracking</h3>
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3 align="center">
+        <strong><a href="https://github.com/Wassimhfaiedh/Multispectral-Object-Detection-YOLO26-Cross-Modal-RGB-Thermal-Fusion">Multispectral-Object-Detection-YOLO26</a></h3>
+      <p align="center">
+        <img src="assets/rgbt-yolo.png" width="100%" alt="RGB-Thermal Multispectral YOLO project preview" />
+      </p>
+      <p><strong>Dual-input object detection</strong> system that fuses <strong>RGB</strong> and <strong>thermal</strong> features for robust <strong>person</strong> and <strong>vehicle detection</strong> in challenging visibility conditions.</p>
+      <p><code><strong>RGB-Thermal Fusion</strong></code> <code><strong>YOLO26</strong></code> <code><strong>PyTorch</strong></code></p>
     </td>
     <td width="50%" valign="top">
       <h3 align="center">
@@ -101,6 +117,8 @@
     </td>
   </tr>
 </table>
+
+[Browse all public repositories](https://github.com/Wassimhfaiedh?tab=repositories)
 
 ---
 
