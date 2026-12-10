@@ -40,6 +40,8 @@
 
 [![CrimpIQ preview: correct crimps and defect classes](https://raw.githubusercontent.com/Wassimhfaiedh/CrimpIQ/main/assets/crimpiq-quality-classes.png)](https://github.com/Wassimhfaiedh/CrimpIQ)
 
+CrimpIQ is a quality-control prototype that uses XGBoost to detect defects in wire crimps from force measurements. It tracks model versions with MLflow, deploys to AWS through GitHub Actions, and monitors the app with Grafana.
+
 <h3>Video Search & Retrieval</h3>
 
 <table>
